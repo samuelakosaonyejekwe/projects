@@ -1,6 +1,6 @@
 /* Cache-first for this site's own static files; network-first for the page. */
-var CACHE = "projects-a9e5b7dce2";
-var CORE = ["./", "index.html", "styles.css?v=a9e5b7dce2", "app.js?v=a9e5b7dce2", "theme.js?v=a9e5b7dce2", "icon.svg", "manifest.webmanifest",
+var CACHE = "projects-a2d0930537";
+var CORE = ["./", "index.html", "styles.css?v=a2d0930537", "app.js?v=a2d0930537", "theme.js?v=a2d0930537", "icon.svg", "manifest.webmanifest",
   "img/firecal-640.webp", "img/lunahorizon-640.webp", "img/terrawaltz-640.webp", "img/flame-in-freefall-640.webp", "img/analogscope-640.webp"];
 
 self.addEventListener("install", function (e) {
