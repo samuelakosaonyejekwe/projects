@@ -101,7 +101,7 @@
         el("h3", { id: "d-title", text: p.name }),
         el("p", { "class": "tagline", text: p.tagline }),
         el("p", { text: p.summary }),
-        el("p", { "class": "challenge" }, [el("span", { text: "Challenge" }), document.createTextNode(p.challenge)]),
+        p.challenge ? el("p", { "class": "challenge" }, [el("span", { text: "Challenge" }), document.createTextNode(p.challenge)]) : null,
         el("h4", { text: "What it does" }), list(p.features, "list"),
         el("h4", { text: "Data" }), list(p.data, "pills"),
         el("h4", { text: "Built with" }), list(p.tech, "pills"),
