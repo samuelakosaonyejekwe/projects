@@ -188,7 +188,7 @@
         if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id); });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["projects", "compare", "about"].forEach(function (id) { io.observe(document.getElementById(id)); });
+    ["projects", "compare"].forEach(function (id) { io.observe(document.getElementById(id)); });
   }
 
   /* ---------- offline / instant repeat visits ---------- */
