@@ -146,5 +146,18 @@ dialog[open]{animation:pop .22s ease}
 }
 @media print{.top,.tools,dialog,.actions{display:none}body{background:#fff;color:#000}.card{break-inside:avoid;box-shadow:none}}
 @media (hover:hover){.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 60%,var(--line))}.card:hover .shot img{transform:scale(1.03)}}
+@media (max-width:700px){
+  table{min-width:0}
+  table,tbody,tr,th,td{display:block;width:auto}
+  thead{display:none}
+  tbody tr{padding:14px 16px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  th,td{border:0;padding:2px 0}
+  tbody th{font-size:18px;margin-bottom:4px}
+  td[data-label]{display:grid;grid-template-columns:96px 1fr;gap:8px}
+  td[data-label]::before{content:attr(data-label);color:var(--muted);font-size:13px;font-weight:600}
+  td.go{padding-top:8px}
+  td.go a{display:inline-flex;min-height:44px;align-items:center;font-weight:600}
+}
 
 .a-firecal{--accent:#f97316}.a-lunahorizon{--accent:#60a5fa}.a-terrawaltz{--accent:#a78bfa}.a-flame-in-freefall{--accent:#ef4444}.a-analogscope{--accent:#22c55e}
