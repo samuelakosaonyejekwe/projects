@@ -19,7 +19,21 @@
   /* ---------- search + filter ---------- */
   var q = $("#q"), cards = $$(".card"), chips = $$(".chip"), count = $("#count"), empty = $("#empty");
   var tag = "all";
-  function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  var grid = $("#grid");
+  function layout() {
+    var vis = cards.filter(function (c) { return !c.hidden; });
+    var n = vis.length, wideNow = window.matchMedia("(min-width: 1100px)").matches, twoCol = window.matchMedia("(min-width: 700px)").matches;
+    cards.forEach(function (c) { c.classList.remove("last", "big", "wide"); });
+    grid.className = "grid n" + n + (n % 2 === 1 ? " odd" : "");
+    if (n % 2 === 1) vis[n - 1].classList.add("last");
+    if (n === 5) { vis[3].classList.add("big"); vis[4].classList.add("big"); }
+    /* a lone card on a row is shown side by side (image left, text right) so the row is filled */
+    if (n === 1 && twoCol) vis[0].classList.add("wide");
+    else if (n % 2 === 1 && twoCol && !wideNow) vis[n - 1].classList.add("wide");
+  }
+  var rz;
+  window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(layout, 120); });
+  function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   var hay = cards.map(function (c) { return norm(c.getAttribute("data-search")); });
 
   function apply() {
@@ -33,7 +47,9 @@
     });
     count.textContent = shown === cards.length ? "Showing all " + shown : "Showing " + shown + " of " + cards.length;
     empty.hidden = shown !== 0;
+    layout();
   }
+  layout();
   var timer;
   q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 60); });
   chips.forEach(function (ch) {

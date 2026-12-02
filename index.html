@@ -24,9 +24,9 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" as="image" href="img/firecal-640.webp" imagesrcset="img/firecal-640.webp 640w, img/firecal-1280.webp 1280w" imagesizes="(min-width: 1100px) 520px, (min-width: 700px) 50vw, 100vw">
-<link rel="stylesheet" href="styles.css?v=4638c41224">
-<script src="theme.js?v=4638c41224"></script>
-<script src="app.js?v=4638c41224" defer></script>
+<link rel="stylesheet" href="styles.css?v=56dfa120b7">
+<script src="theme.js?v=56dfa120b7"></script>
+<script src="app.js?v=56dfa120b7" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Space Apps 2026 Projects", "url": "https://samuelakosaonyejekwe.github.io/projects/", "author": {"@type": "Person", "name": "Samuel Akosa Onyejekwe", "url": "https://github.com/samuelakosaonyejekwe"}, "hasPart": [{"@type": "SoftwareApplication", "name": "FireCal", "url": "https://samuelakosaonyejekwe.github.io/firecal/", "applicationCategory": "Science", "operatingSystem": "Any (web browser)", "description": "Harmonized MODIS + VIIRS burning calendar, anywhere on Earth."}, {"@type": "SoftwareApplication", "name": "LunaHorizon", "url": "https://samuelakosaonyejekwe.github.io/lunahorizon/", "applicationCategory": "Science", "operatingSystem": "Any (web browser)", "description": "Where and when will the Sun and Earth be up at the lunar south pole?"}, {"@type": "SoftwareApplication", "name": "TerraWaltz", "url": "https://samuelakosaonyejekwe.github.io/terrawaltz/", "applicationCategory": "Science", "operatingSystem": "Any (web browser)", "description": "Watch Earth's surface dance in NISAR radar."}, {"@type": "SoftwareApplication", "name": "Flame in Freefall", "url": "https://samuelakosaonyejekwe.github.io/flame-in-freefall/", "applicationCategory": "Science", "operatingSystem": "Any (web browser)", "description": "Fire behaves differently in freefall: microgravity fire safety intelligence."}, {"@type": "SoftwareApplication", "name": "AnalogScope", "url": "https://samuelakosaonyejekwe.github.io/analogscope/", "applicationCategory": "Science", "operatingSystem": "Any (web browser)", "description": "Earth analogs for Moon and Mars bases."}]}</script>
 </head>
 <body>
@@ -45,20 +45,30 @@
 
 <main id="top">
   <section class="hero wrap">
-    <p class="eyebrow">NASA Space Apps Challenge 2026</p>
-    <h1>Five apps. <span class="grad">Earth, Moon, Mars</span> and the fire in between.</h1>
-    <p class="lead">Free, installable web apps built on open NASA data. Each one opens in your browser on any phone, tablet or computer, and keeps working offline.</p>
-    <ul class="stats" aria-label="At a glance">
-      <li><b>5</b><span>live apps</span></li>
-      <li><b>3</b><span>worlds</span></li>
-      <li><b>100%</b><span>free and in the browser</span></li>
-    </ul>
+    <div class="hero-text">
+      <p class="eyebrow">NASA Space Apps Challenge 2026</p>
+      <h1>Five apps. <span class="grad">Earth, Moon, Mars</span> and the fire in between.</h1>
+      <p class="lead">Free, installable web apps built on open NASA data. Each one opens in your browser on any phone, tablet or computer, and keeps working offline.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#projects">Explore the projects</a>
+        <a class="btn" href="#compare">Compare them</a>
+      </div>
+      <ul class="stats" aria-label="At a glance">
+        <li><b>5</b><span>live apps</span></li>
+        <li><b>3</b><span>worlds</span></li>
+        <li><b>0</b><span>accounts needed</span></li>
+      </ul>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <a class="tile t1" href="#p/lunahorizon" data-open="lunahorizon" tabindex="-1"><img src="img/lunahorizon-640.webp" width="640" height="400" alt="" decoding="async"></a>
+      <a class="tile t2" href="#p/firecal" data-open="firecal" tabindex="-1"><img src="img/firecal-640.webp" width="640" height="400" alt="" decoding="async"></a>
+      <a class="tile t3" href="#p/analogscope" data-open="analogscope" tabindex="-1"><img src="img/analogscope-640.webp" width="640" height="400" alt="" decoding="async"></a>
+    </div>
   </section>
 
   <section id="projects" class="wrap" aria-labelledby="projects-h">
     <div class="sec-head">
-      <h2 id="projects-h">Projects</h2>
-      <p id="count" class="muted" aria-live="polite">Showing all 5</p>
+      <h2 id="projects-h">Projects <span id="count" class="count" aria-live="polite">Showing all 5</span></h2>
     </div>
     <div class="tools">
       <label class="search">
@@ -84,7 +94,7 @@
     <div class="actions">
       <a class="btn primary" href="https://samuelakosaonyejekwe.github.io/firecal/" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span></a>
       <button class="btn" type="button" data-open="firecal">Details</button>
-      <a class="btn ghost" href="https://github.com/samuelakosaonyejekwe/firecal" target="_blank" rel="noopener noreferrer" aria-label="FireCal source code on GitHub">Code</a>
+      <a class="icon-btn code" href="https://github.com/samuelakosaonyejekwe/firecal" target="_blank" rel="noopener noreferrer" aria-label="FireCal source code on GitHub" title="Source code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
     </div>
   </div>
 </article>
@@ -102,7 +112,7 @@
     <div class="actions">
       <a class="btn primary" href="https://samuelakosaonyejekwe.github.io/lunahorizon/" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span></a>
       <button class="btn" type="button" data-open="lunahorizon">Details</button>
-      <a class="btn ghost" href="https://github.com/samuelakosaonyejekwe/lunahorizon" target="_blank" rel="noopener noreferrer" aria-label="LunaHorizon source code on GitHub">Code</a>
+      <a class="icon-btn code" href="https://github.com/samuelakosaonyejekwe/lunahorizon" target="_blank" rel="noopener noreferrer" aria-label="LunaHorizon source code on GitHub" title="Source code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
     </div>
   </div>
 </article>
@@ -120,7 +130,7 @@
     <div class="actions">
       <a class="btn primary" href="https://samuelakosaonyejekwe.github.io/terrawaltz/" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span></a>
       <button class="btn" type="button" data-open="terrawaltz">Details</button>
-      <a class="btn ghost" href="https://github.com/samuelakosaonyejekwe/terrawaltz" target="_blank" rel="noopener noreferrer" aria-label="TerraWaltz source code on GitHub">Code</a>
+      <a class="icon-btn code" href="https://github.com/samuelakosaonyejekwe/terrawaltz" target="_blank" rel="noopener noreferrer" aria-label="TerraWaltz source code on GitHub" title="Source code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
     </div>
   </div>
 </article>
@@ -138,7 +148,7 @@
     <div class="actions">
       <a class="btn primary" href="https://samuelakosaonyejekwe.github.io/flame-in-freefall/" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span></a>
       <button class="btn" type="button" data-open="flame-in-freefall">Details</button>
-      <a class="btn ghost" href="https://github.com/samuelakosaonyejekwe/flame-in-freefall" target="_blank" rel="noopener noreferrer" aria-label="Flame in Freefall source code on GitHub">Code</a>
+      <a class="icon-btn code" href="https://github.com/samuelakosaonyejekwe/flame-in-freefall" target="_blank" rel="noopener noreferrer" aria-label="Flame in Freefall source code on GitHub" title="Source code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
     </div>
   </div>
 </article>
@@ -156,7 +166,7 @@
     <div class="actions">
       <a class="btn primary" href="https://samuelakosaonyejekwe.github.io/analogscope/" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span></a>
       <button class="btn" type="button" data-open="analogscope">Details</button>
-      <a class="btn ghost" href="https://github.com/samuelakosaonyejekwe/analogscope" target="_blank" rel="noopener noreferrer" aria-label="AnalogScope source code on GitHub">Code</a>
+      <a class="icon-btn code" href="https://github.com/samuelakosaonyejekwe/analogscope" target="_blank" rel="noopener noreferrer" aria-label="AnalogScope source code on GitHub" title="Source code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
     </div>
   </div>
 </article>
@@ -168,22 +178,22 @@
     <div class="sec-head"><h2 id="compare-h">Compare at a glance</h2></div>
     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="compare-h">
       <table>
-        <thead><tr><th scope="col">App</th><th scope="col">Topics</th><th scope="col">Made for</th><th scope="col">Key data</th><th scope="col">Licence</th><th scope="col"><span class="sr">Link</span></th></tr></thead>
-        <tbody><tr><th scope="row"><a href="#p/firecal" data-open="firecal">FireCal</a></th>
-<td data-label="Topics">Earth, Fire</td><td data-label="Made for">Emergency responders, land managers, scientists</td><td data-label="Key data">NASA FIRMS: MODIS Collection 6.1</td><td data-label="Licence">Apache-2.0</td>
-<td class="go"><a href="https://samuelakosaonyejekwe.github.io/firecal/" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a></td></tr>
-<tr><th scope="row"><a href="#p/lunahorizon" data-open="lunahorizon">LunaHorizon</a></th>
-<td data-label="Topics">Moon</td><td data-label="Made for">Mission planners, educators and the public</td><td data-label="Key data">NASA LRO LOLA polar elevation models</td><td data-label="Licence">MIT</td>
-<td class="go"><a href="https://samuelakosaonyejekwe.github.io/lunahorizon/" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a></td></tr>
-<tr><th scope="row"><a href="#p/terrawaltz" data-open="terrawaltz">TerraWaltz</a></th>
-<td data-label="Topics">Earth, Radar</td><td data-label="Made for">Anyone tracking surface change</td><td data-label="Key data">NASA-ISRO NISAR products</td><td data-label="Licence">MIT</td>
-<td class="go"><a href="https://samuelakosaonyejekwe.github.io/terrawaltz/" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a></td></tr>
-<tr><th scope="row"><a href="#p/flame-in-freefall" data-open="flame-in-freefall">Flame in Freefall</a></th>
-<td data-label="Topics">Fire, Spaceflight</td><td data-label="Made for">Spacecraft fire safety engineers, researchers and students</td><td data-label="Key data">NASA Technical Reports Server</td><td data-label="Licence">Not listed</td>
-<td class="go"><a href="https://samuelakosaonyejekwe.github.io/flame-in-freefall/" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a></td></tr>
-<tr><th scope="row"><a href="#p/analogscope" data-open="analogscope">AnalogScope</a></th>
-<td data-label="Topics">Earth, Moon, Mars</td><td data-label="Made for">Planetary analog researchers and mission planners</td><td data-label="Key data">NASA POWER</td><td data-label="Licence">MIT</td>
-<td class="go"><a href="https://samuelakosaonyejekwe.github.io/analogscope/" target="_blank" rel="noopener noreferrer">Open <span aria-hidden="true">↗</span></a></td></tr></tbody>
+        <thead><tr><th scope="col">App</th><th scope="col">Topics</th><th scope="col">Made for</th><th scope="col">Key data</th><th scope="col"><span class="sr">Link</span></th></tr></thead>
+        <tbody><tr class="a-firecal"><th scope="row"><a href="#p/firecal" data-open="firecal">FireCal</a></th>
+<td data-label="Topics">Earth, Fire</td><td data-label="Made for">Emergency responders, land managers, scientists</td><td data-label="Key data">NASA FIRMS: MODIS Collection 6.1</td>
+<td class="go"><a class="open-btn" href="https://samuelakosaonyejekwe.github.io/firecal/" target="_blank" rel="noopener noreferrer" aria-label="Open FireCal">Open app <span aria-hidden="true">↗</span></a></td></tr>
+<tr class="a-lunahorizon"><th scope="row"><a href="#p/lunahorizon" data-open="lunahorizon">LunaHorizon</a></th>
+<td data-label="Topics">Moon</td><td data-label="Made for">Mission planners, educators and the public</td><td data-label="Key data">NASA LRO LOLA polar elevation models</td>
+<td class="go"><a class="open-btn" href="https://samuelakosaonyejekwe.github.io/lunahorizon/" target="_blank" rel="noopener noreferrer" aria-label="Open LunaHorizon">Open app <span aria-hidden="true">↗</span></a></td></tr>
+<tr class="a-terrawaltz"><th scope="row"><a href="#p/terrawaltz" data-open="terrawaltz">TerraWaltz</a></th>
+<td data-label="Topics">Earth, Radar</td><td data-label="Made for">Anyone tracking surface change</td><td data-label="Key data">NASA-ISRO NISAR products</td>
+<td class="go"><a class="open-btn" href="https://samuelakosaonyejekwe.github.io/terrawaltz/" target="_blank" rel="noopener noreferrer" aria-label="Open TerraWaltz">Open app <span aria-hidden="true">↗</span></a></td></tr>
+<tr class="a-flame-in-freefall"><th scope="row"><a href="#p/flame-in-freefall" data-open="flame-in-freefall">Flame in Freefall</a></th>
+<td data-label="Topics">Fire, Spaceflight</td><td data-label="Made for">Spacecraft fire safety engineers, researchers and students</td><td data-label="Key data">NASA Technical Reports Server</td>
+<td class="go"><a class="open-btn" href="https://samuelakosaonyejekwe.github.io/flame-in-freefall/" target="_blank" rel="noopener noreferrer" aria-label="Open Flame in Freefall">Open app <span aria-hidden="true">↗</span></a></td></tr>
+<tr class="a-analogscope"><th scope="row"><a href="#p/analogscope" data-open="analogscope">AnalogScope</a></th>
+<td data-label="Topics">Earth, Moon, Mars</td><td data-label="Made for">Planetary analog researchers and mission planners</td><td data-label="Key data">NASA POWER</td>
+<td class="go"><a class="open-btn" href="https://samuelakosaonyejekwe.github.io/analogscope/" target="_blank" rel="noopener noreferrer" aria-label="Open AnalogScope">Open app <span aria-hidden="true">↗</span></a></td></tr></tbody>
       </table>
     </div>
   </section>
@@ -191,9 +201,15 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <p>Independent projects made for the NASA Space Apps Challenge 2026. Not endorsed by NASA. Data and imagery remain the property of their providers and are used under their open-data terms.</p>
-    <p class="muted">© 2026 Samuel Akosa Onyejekwe</p>
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span><span>Samuel <b>Akosa Onyejekwe</b></span></a>
+      <p>Independent projects made for the NASA Space Apps Challenge 2026. Not endorsed by NASA. Data and imagery remain the property of their providers and are used under their open-data terms.</p>
+    </div>
+    <div class="foot-side">
+      <a class="btn" href="https://github.com/samuelakosaonyejekwe" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg> GitHub</a>
+      <p>© 2026 Samuel Akosa Onyejekwe<br>Code licensed Apache-2.0. Reuse with credit.</p>
+    </div>
   </div>
 </footer>
 
@@ -209,6 +225,6 @@
   </div>
 </dialog>
 
-<script type="application/json" id="projects-data">{"base": "https://samuelakosaonyejekwe.github.io", "gh": "https://github.com/samuelakosaonyejekwe", "projects": [{"id": "firecal", "name": "FireCal", "tagline": "Harmonized MODIS + VIIRS burning calendar, anywhere on Earth.", "challenge": "Harmonization of MODIS and VIIRS Hot Spots", "tags": ["Earth", "Fire"], "accent": "#f97316", "summary": "Satellites have tracked fires since 2000, but the record is split: the older MODIS sensors and the sharper VIIRS sensor count fires differently. FireCal harmonizes both into one consistent 24-year burning calendar for any country, map square or box you draw.", "features": ["Month by year burning calendar with an anomaly view", "Fire season timing: when it opens, peaks and closes", "Unusual months flagged automatically", "Early warning: this week compared with every year since 2001", "Plain-language briefings for responders, land managers and scientists", "Shareable links, print reports, CSV export, works offline"], "data": ["NASA FIRMS: MODIS Collection 6.1", "NASA FIRMS: VIIRS S-NPP and NOAA-20", "Natural Earth boundaries", "GeoNames place names"], "tech": ["Python", "Static web app", "Installable PWA"], "license": "Apache-2.0", "users": "Emergency responders, land managers, scientists"}, {"id": "lunahorizon", "name": "LunaHorizon", "tagline": "Where and when will the Sun and Earth be up at the lunar south pole?", "challenge": "CLPS Lunar Mission Browser", "tags": ["Moon"], "accent": "#60a5fa", "summary": "At the Moon's south pole the Sun skims the horizon and Earth bobs in and out of view behind mountains. LunaHorizon traces real NASA LOLA terrain horizons and computes Sun and Earth positions, so you can compare landing sites and dates for solar power and direct-to-Earth communication in seconds.", "features": ["Site Map: yearly sunlight and Earth-visibility maps", "Explorer: horizon panorama, Sun and Earth tracks, time machine", "Compare: rank landing sites on several metrics", "Window Finder: test landing times against mission profiles, export to calendar", "3D south pole terrain with ray-traced shadows", "Learn pages and glossary; works offline"], "data": ["NASA LRO LOLA polar elevation models", "JPL DE421 / DE440 ephemerides (validation)", "Artemis III candidate regions", "LROC NAC mosaic"], "tech": ["ES modules", "Canvas and WebGL2", "Web Workers", "Installable PWA"], "license": "MIT", "users": "Mission planners, educators and the public"}, {"id": "terrawaltz", "name": "TerraWaltz", "tagline": "Watch Earth's surface dance in NISAR radar.", "challenge": "Dancing with the SARs", "tags": ["Earth", "Radar"], "accent": "#a78bfa", "summary": "TerraWaltz pulls the newest NASA-ISRO NISAR radar acquisitions straight from NASA every time you open it, then lets you see what changed: floods, fires, earthquakes, volcanoes, glaciers, forests and farms, day or night, through clouds, anywhere on Earth.", "features": ["Live: the newest NISAR passes on a world map", "Explore: find radar passes over any place", "Change Lab: compare two dates with swipe, flicker and change maps", "Events: natural hazards matched to before and after passes", "Watch: saved places with new-pass alerts and calendar export", "Learn: how radar sees change, with a quiz"], "data": ["NASA-ISRO NISAR products", "NASA CMR and ASF DAAC", "NASA EONET hazards", "NASA GIBS MODIS imagery", "USGS earthquakes"], "tech": ["Static web app, no server", "Leaflet", "IndexedDB", "Installable PWA"], "license": "MIT", "users": "Anyone tracking surface change"}, {"id": "flame-in-freefall", "name": "Flame in Freefall", "tagline": "Fire behaves differently in freefall: microgravity fire safety intelligence.", "challenge": "NASA Space Apps Challenge 2026", "tags": ["Fire", "Spaceflight"], "accent": "#ef4444", "summary": "Decades of NASA microgravity combustion experiments, summarized, ranked and interpreted into fire safety actions for crewed missions, from the ISS to a lunar habitat or Mars transit. A screening and teaching tool, not a certification method.", "features": ["Mission briefing with top findings and a readiness checklist", "Ranked insights with adjustable weights and export", "Experiment catalogue with timeline and comparison", "Fire envelope: screening flammability model", "Ask FlameMind: cited answers, computed on your device", "Live NASA research feed and research-gap matrix"], "data": ["NASA Technical Reports Server", "NASA Image and Video Library", "OpenAlex", "Crossref"], "tech": ["No framework", "SVG charts", "On-device search", "Installable PWA"], "license": "Not listed", "users": "Spacecraft fire safety engineers, researchers and students"}, {"id": "analogscope", "name": "AnalogScope", "tagline": "Earth analogs for Moon and Mars bases.", "challenge": "Identify Earth Locations that Analog the Permanent Moon Base Locations and Mars", "tags": ["Earth", "Moon", "Mars"], "accent": "#22c55e", "summary": "AnalogScope scores any place on Earth from 0 to 100 for how well it stands in for eight Moon and Mars environments, from the Artemis lunar south pole to Jezero Crater, explains every score, and scans regions for new, unstudied analog candidates.", "features": ["Explore map of 35 documented analog sites; tap anywhere to score it", "Site report with factor radar, cave evidence and best fieldwork months", "Discover: find new high-scoring analog candidates", "Mission profiles that re-weight the score", "Twin view: Earth site beside its Moon or Mars counterpart", "Live Mars time and weather; installable with an offline map pack"], "data": ["NASA POWER", "NASA GIBS", "NASA Moon Trek / Mars Trek", "JAXA Earth API", "ESA Copernicus", "NOAA and USGS feeds"], "tech": ["Vanilla JS modules", "Leaflet", "Installable PWA"], "license": "MIT", "users": "Planetary analog researchers and mission planners"}]}</script>
+<script type="application/json" id="projects-data">{"base": "https://samuelakosaonyejekwe.github.io", "gh": "https://github.com/samuelakosaonyejekwe", "projects": [{"id": "firecal", "name": "FireCal", "tagline": "Harmonized MODIS + VIIRS burning calendar, anywhere on Earth.", "challenge": "Harmonization of MODIS and VIIRS Hot Spots", "tags": ["Earth", "Fire"], "accent": "#f97316", "summary": "Satellites have tracked fires since 2000, but the record is split: the older MODIS sensors and the sharper VIIRS sensor count fires differently. FireCal harmonizes both into one consistent 24-year burning calendar for any country, map square or box you draw.", "features": ["Month by year burning calendar with an anomaly view", "Fire season timing: when it opens, peaks and closes", "Unusual months flagged automatically", "Early warning: this week compared with every year since 2001", "Plain-language briefings for responders, land managers and scientists", "Shareable links, print reports, CSV export, works offline"], "data": ["NASA FIRMS: MODIS Collection 6.1", "NASA FIRMS: VIIRS S-NPP and NOAA-20", "Natural Earth boundaries", "GeoNames place names"], "tech": ["Python", "Static web app", "Installable PWA"], "license": "Apache-2.0", "users": "Emergency responders, land managers, scientists"}, {"id": "lunahorizon", "name": "LunaHorizon", "tagline": "Where and when will the Sun and Earth be up at the lunar south pole?", "challenge": "CLPS Lunar Mission Browser", "tags": ["Moon"], "accent": "#60a5fa", "summary": "At the Moon's south pole the Sun skims the horizon and Earth bobs in and out of view behind mountains. LunaHorizon traces real NASA LOLA terrain horizons and computes Sun and Earth positions, so you can compare landing sites and dates for solar power and direct-to-Earth communication in seconds.", "features": ["Site Map: yearly sunlight and Earth-visibility maps", "Explorer: horizon panorama, Sun and Earth tracks, time machine", "Compare: rank landing sites on several metrics", "Window Finder: test landing times against mission profiles, export to calendar", "3D south pole terrain with ray-traced shadows", "Learn pages and glossary; works offline"], "data": ["NASA LRO LOLA polar elevation models", "JPL DE421 / DE440 ephemerides (validation)", "Artemis III candidate regions", "LROC NAC mosaic"], "tech": ["ES modules", "Canvas and WebGL2", "Web Workers", "Installable PWA"], "license": "Apache-2.0", "users": "Mission planners, educators and the public"}, {"id": "terrawaltz", "name": "TerraWaltz", "tagline": "Watch Earth's surface dance in NISAR radar.", "challenge": "Dancing with the SARs", "tags": ["Earth", "Radar"], "accent": "#a78bfa", "summary": "TerraWaltz pulls the newest NASA-ISRO NISAR radar acquisitions straight from NASA every time you open it, then lets you see what changed: floods, fires, earthquakes, volcanoes, glaciers, forests and farms, day or night, through clouds, anywhere on Earth.", "features": ["Live: the newest NISAR passes on a world map", "Explore: find radar passes over any place", "Change Lab: compare two dates with swipe, flicker and change maps", "Events: natural hazards matched to before and after passes", "Watch: saved places with new-pass alerts and calendar export", "Learn: how radar sees change, with a quiz"], "data": ["NASA-ISRO NISAR products", "NASA CMR and ASF DAAC", "NASA EONET hazards", "NASA GIBS MODIS imagery", "USGS earthquakes"], "tech": ["Static web app, no server", "Leaflet", "IndexedDB", "Installable PWA"], "license": "Apache-2.0", "users": "Anyone tracking surface change"}, {"id": "flame-in-freefall", "name": "Flame in Freefall", "tagline": "Fire behaves differently in freefall: microgravity fire safety intelligence.", "challenge": "NASA Space Apps Challenge 2026", "tags": ["Fire", "Spaceflight"], "accent": "#ef4444", "summary": "Decades of NASA microgravity combustion experiments, summarized, ranked and interpreted into fire safety actions for crewed missions, from the ISS to a lunar habitat or Mars transit. A screening and teaching tool, not a certification method.", "features": ["Mission briefing with top findings and a readiness checklist", "Ranked insights with adjustable weights and export", "Experiment catalogue with timeline and comparison", "Fire envelope: screening flammability model", "Ask FlameMind: cited answers, computed on your device", "Live NASA research feed and research-gap matrix"], "data": ["NASA Technical Reports Server", "NASA Image and Video Library", "OpenAlex", "Crossref"], "tech": ["No framework", "SVG charts", "On-device search", "Installable PWA"], "license": "Apache-2.0", "users": "Spacecraft fire safety engineers, researchers and students"}, {"id": "analogscope", "name": "AnalogScope", "tagline": "Earth analogs for Moon and Mars bases.", "challenge": "Identify Earth Locations that Analog the Permanent Moon Base Locations and Mars", "tags": ["Earth", "Moon", "Mars"], "accent": "#22c55e", "summary": "AnalogScope scores any place on Earth from 0 to 100 for how well it stands in for eight Moon and Mars environments, from the Artemis lunar south pole to Jezero Crater, explains every score, and scans regions for new, unstudied analog candidates.", "features": ["Explore map of 35 documented analog sites; tap anywhere to score it", "Site report with factor radar, cave evidence and best fieldwork months", "Discover: find new high-scoring analog candidates", "Mission profiles that re-weight the score", "Twin view: Earth site beside its Moon or Mars counterpart", "Live Mars time and weather; installable with an offline map pack"], "data": ["NASA POWER", "NASA GIBS", "NASA Moon Trek / Mars Trek", "JAXA Earth API", "ESA Copernicus", "NOAA and USGS feeds"], "tech": ["Vanilla JS modules", "Leaflet", "Installable PWA"], "license": "Apache-2.0", "users": "Planetary analog researchers and mission planners"}]}</script>
 </body>
 </html>
